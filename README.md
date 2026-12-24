@@ -8,6 +8,10 @@ Write a C program on a PC, compile it with z88dk and run it under CP/M on the AD
 
 [Download the 160K data disk](https://raw.githubusercontent.com/reed-rosa/coleco-adam-projects/main/cpm-programming-in-c/disks/hello.dsk) · [Read the MAME instructions](cpm-programming-in-c/Hello-World.md#run-it-in-mame) · [View hello.c](cpm-programming-in-c/source/hello.c)
 
+### [The Whole Thing — Thom Cherryhomes’ Coleco ADAM source collection](adam-source-collection/The-Whole-Thing.md)
+
+Browse 19 of Thom’s ADAM and ColecoVision repositories or grab them all with [one Bash script](adam-source-collection/whole_thing.bash). Start with Hello World, draw the SmartKeys or read a disk block.
+
 ### In preparation
 
 - Coleco ADAM FAQ
