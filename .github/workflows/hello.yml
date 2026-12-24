@@ -1,0 +1,40 @@
+name: Build ADAM Hello World
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'cpm-programming-in-c/source/hello.c'
+      - '.github/workflows/hello.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compile for CP/M and make a 160K ADAM data disk
+        working-directory: cpm-programming-in-c
+        run: |
+          mkdir build
+          cp source/hello.c build/
+          cd build
+          docker run --rm --network none -v "$PWD:/src" -w /src z88dk/z88dk:2.4 \
+            zcc +cpm -subtype=adam -o hello.com hello.c -create-app
+          test -s hello.com
+          test "$(stat -c %s hello.img)" = 163840
+          mv hello.img hello.dsk
+          grep -aFq 'HELLO   COM' hello.dsk
+          sha256sum hello.com hello.dsk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adam-hello
+          path: |
+            cpm-programming-in-c/build/hello.com
+            cpm-programming-in-c/build/hello.dsk
