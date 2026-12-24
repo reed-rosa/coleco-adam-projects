@@ -12,10 +12,13 @@ Write a C program on a PC, compile it with z88dk and run it under CP/M on the AD
 
 Browse 19 of Thom’s ADAM and ColecoVision repositories or grab them all with [one Bash script](adam-source-collection/whole_thing.bash). Start with Hello World, draw the SmartKeys or read a disk block.
 
+### [How much flash is in my PiColeco?](picoleco-memory-identification/PiColeco-Flash.md)
+
+Two close-up photos show which chip to read and how the `128` on mine works out to 16 MiB of flash.
+
 ### In preparation
 
 - Coleco ADAM FAQ
-- Identifying the memory chip on a PiColeco board
 
 ---
 
