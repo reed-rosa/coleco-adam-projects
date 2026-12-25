@@ -30,6 +30,10 @@ This table applies to flash parts that use this numbering scheme. If your markin
 
 The RP2040 has its own working RAM. The flash chip holds the firmware and cartridge files, so the space available for games will be smaller than the total above.
 
+## Latest firmware
+
+[Download the latest PiColeco firmware](https://github.com/mvancopp1/PiCOLECO) from [mvancopp1](https://github.com/mvancopp1). For the 16 MiB ColecoVision cartridge shown here, choose the highest-numbered `PICOLECO_…M.uf2` file without `Pencil` in its name.
+
 ## Where this started
 
 Thanks to **plasticbugs** for pointing out the eight-pin chip and **mvancopp** for explaining how to read the capacity. The discussion is in [4Mbyte MegaCart support now in PiColeco!](https://forums.atariage.com/topic/395067-4mbyte-megacart-support-now-in-picoleco/) on AtariAge.
